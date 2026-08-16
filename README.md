@@ -1,16 +1,79 @@
-# React + Vite
+# 🖼️ Unsplash Image Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive image gallery built with **React** and the **Unsplash API**.
 
-Currently, two official plugins are available:
+Users can search for images, browse different categories, and download their favorite images directly from the gallery.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔎 Search images dynamically
+- 🖼️ Fetch images from the Unsplash API
+- 🏷️ Browse images by categories
+- 📥 Download images
+- ⚡ Fast and dynamic image loading
+- ⏳ Loading skeletons
+- ❌ Error handling
+- 📱 Fully responsive design
+- 🎨 Modern professional dark UI
+- ❤️ Display photographer information and likes
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- CSS3
+- CSS Grid
+- Flexbox
+- Unsplash API
+- Vite
+
+---
+
+## 📚 Key Concepts
+
+This project demonstrates:
+
+### API Fetching
+
+Images are retrieved dynamically from the Unsplash API using JavaScript's `fetch()` function.
+
+### React `useEffect`
+
+`useEffect` is used to fetch the initial collection of images when the application loads.
+
+### React State
+
+The application uses React state to manage:
+
+- Images
+- Search input
+- Loading state
+- Error state
+- Selected categories
+
+### CSS Grid
+
+CSS Grid is used to create the responsive image gallery layout.
+
+### Flexbox
+
+Flexbox is used for:
+
+- Navigation
+- Search bar
+- Categories
+- Image information
+- Footer
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Ok-26/unsplash-gallery.git
